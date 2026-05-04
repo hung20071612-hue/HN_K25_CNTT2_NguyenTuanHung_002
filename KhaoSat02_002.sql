@@ -36,6 +36,9 @@ CREATE TABLE Payments (
     payment_method VARCHAR(50) NOT NULL
 );
 
+ALTER TABLE Movies 
+ADD COLUMN release_year INT NOT NULL;
+
 INSERT INTO Movies (movie_id,title,genre,duration,ticket_price,status,release_year)
 VALUES
 ('V01', 'Lật Mặt 7', 'Gia đình', 138, 100000, 'Showing',2024),
